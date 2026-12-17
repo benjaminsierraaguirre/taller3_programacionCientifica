@@ -1,0 +1,31 @@
+{
+  "k_optimo": 9,
+  "umbral_varianza": 0.95,
+  "total_imagenes": 2148,
+  "columnas_caracteristicas": [
+    "area",
+    "perimetro",
+    "eje_mayor",
+    "eje_menor",
+    "relacion_aspecto",
+    "excentricidad",
+    "circularidad",
+    "solidez",
+    "extension",
+    "media_r",
+    "media_g",
+    "media_b",
+    "std_r",
+    "std_g",
+    "std_b",
+    "media_h",
+    "media_s",
+    "media_v",
+    "std_h",
+    "std_s",
+    "std_v",
+    "media_gris",
+    "std_gris",
+    "densidad_bordes"
+  ]
+}
